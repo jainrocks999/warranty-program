@@ -16,7 +16,7 @@ get_header(); ?>
 $path = plugin_dir_path(__DIR__);
 require_once $path . 'vendor/autoload.php';
 
-\Stripe\Stripe::setApiKey('sk_test_51NJt0USBDPJos8piae2R1Da2qPnvDWHkGOB9ir0QkCU6g8CeOt1R7WhKZQ91Ro4oQgECzqDP2zNfS1cPg25I8m6I00gjKeQyFM');
+\Stripe\Stripe::setApiKey('secret_key');
 
 if (!isset($_GET['session_id'])) {
     echo '<div class="container py-5 text-center"><div class="alert alert-danger">Invalid session. Please try again.</div></div>';

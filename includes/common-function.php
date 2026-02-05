@@ -84,7 +84,7 @@ add_action('rest_api_init', function () {
 
 function myplugin_stripe_webhook_log_handler(WP_REST_Request $request) {
     global $wpdb;
-    $endpoint_secret = 'whsec_Hu4V3x2iHB0OYm61fjaKN01M61dAFnCX'; 
+    $endpoint_secret = 'webhook_secret_key'; 
     // $payload = $request->get_body();
     // $sig_header = $_SERVER['HTTP_STRIPE_SIGNATURE'] ?? '';
     try {
@@ -111,10 +111,6 @@ function myplugin_stripe_webhook_log_handler(WP_REST_Request $request) {
             400
         );
     }
-    
-    echo "<pre>";
-    print_r($results);
-    die();
 
     return new WP_REST_Response(array('status' => 'success'), 200);
 }
