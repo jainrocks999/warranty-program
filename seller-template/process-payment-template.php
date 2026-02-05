@@ -6,7 +6,7 @@
 $path = plugin_dir_path(__DIR__);
 require_once $path . 'vendor/autoload.php';
 
-\Stripe\Stripe::setApiKey('secret_key');
+//\Stripe\Stripe::setApiKey('secret_key');
 $warranty_id = intval($_GET['pay_warranty']);
 if (!isset($_GET['pay_warranty'])) {
     wp_die("Invalid Request");

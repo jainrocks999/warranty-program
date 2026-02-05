@@ -13,7 +13,7 @@ add_action('wp_enqueue_scripts', 'uim_enqueue_admin_assets');
 get_header(); 
 
 require_once plugin_dir_path(__DIR__) . 'vendor/autoload.php';
-\Stripe\Stripe::setApiKey('secre_key');
+//\Stripe\Stripe::setApiKey('secre_key');
 
 $session_id = isset($_GET['session_id']) ? sanitize_text_field($_GET['session_id']) : '';
 
